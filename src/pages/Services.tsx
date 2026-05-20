@@ -10,7 +10,6 @@ import {
   Briefcase,
   Bus,
   CalendarCheck,
-  ChevronRight,
   Car,
   Clock3,
   CreditCard,
@@ -20,7 +19,6 @@ import {
   GraduationCap,
   HandCoins,
   Hotel,
-  Home,
   IdCard,
   Landmark,
   MailCheck,
@@ -54,7 +52,7 @@ import {
 import { fallbackServices } from "@/lib/fallback-content";
 import { fetchServices, type ServiceRecord } from "@/lib/travel-cms";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
-import servicesHeroImage from "@/assets/hero-hotel.jpg";
+import serviceBreadcrumbImage from "@/assets/breadcrumbs/Service breadcrumb.png";
 
 const iconMap: Record<string, React.ElementType> = {
   Plane,
@@ -2686,40 +2684,12 @@ const Services = () => {
 
   return (
     <div className="pt-16">
-      <section className="relative overflow-hidden px-4 py-20 sm:py-24">
+      <section className="w-full">
         <img
-          src={servicesHeroImage}
-          alt="Luxury travel planning services"
-          className="services-hero-image absolute inset-0 h-full w-full object-cover"
+          src={serviceBreadcrumbImage}
+          alt="Services page banner"
+          className="block h-auto w-full"
         />
-        <div className="services-hero-light absolute -left-24 top-0 h-[340px] w-[340px] rounded-full" />
-        <div className="services-hero-light-delayed absolute -right-20 bottom-0 h-[320px] w-[320px] rounded-full" />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(15,23,42,0.8),rgba(236,117,0,0.64)),linear-gradient(180deg,rgba(15,23,42,0.2),rgba(15,23,42,0.54))]" />
-        <div className="absolute inset-0 opacity-25 [background-image:radial-gradient(circle_at_18%_30%,rgba(255,255,255,0.35),transparent_32%),radial-gradient(circle_at_80%_70%,rgba(255,255,255,0.22),transparent_28%)]" />
-
-        <div className="container relative z-10 mx-auto flex min-h-[230px] flex-col items-center justify-center text-center text-white">
-          <div className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/15 px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-slate-950/10 backdrop-blur-md">
-            <Home size={15} />
-            <Link to="/" className="transition hover:text-white/80">
-              Home
-            </Link>
-            <ChevronRight size={15} className="text-white/70" />
-            <span>Services</span>
-          </div>
-
-          <div className="animate-fade-up mt-5 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-xs font-bold uppercase tracking-[0.24em] text-primary-foreground shadow-[0_16px_30px_rgba(236,117,0,0.28)] [animation-delay:120ms]">
-            <Plane size={15} />
-            Curated Travel Services
-          </div>
-
-          <h1 className="animate-fade-up mt-5 text-4xl font-extrabold leading-tight sm:text-5xl [animation-delay:180ms]">
-            Our Services
-          </h1>
-          <p className="animate-fade-up mt-3 max-w-2xl text-base leading-7 text-white/90 sm:text-lg [animation-delay:240ms]">
-            Complete travel solutions under one roof for smooth, secure, and
-            memorable journeys.
-          </p>
-        </div>
       </section>
 
       <section className="py-20 px-4">

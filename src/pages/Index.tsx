@@ -131,8 +131,8 @@ const Index = () => {
     <div>
       {/* Hero Carousel */}
       <section className="relative h-[75vh] min-h-[460px] lg:h-[88vh] lg:min-h-[640px] overflow-hidden">
-        <div className="absolute top-0 left-0 right-0 z-20">
-          <div className="pt-16 sm:pt-20 md:pt-24 lg:pt-28">
+        <div className="absolute inset-x-0 top-0 z-20">
+          <div className="pt-1">
             <div className={`${whiteSlidePanelClass} p-4 md:p-6`}>
               <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
                 <div className="flex items-center justify-between md:justify-start">

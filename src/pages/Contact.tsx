@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { createEnquiry } from "@/lib/travel-cms";
+import contactBreadcrumbImage from "@/assets/breadcrumbs/contact breadcrumb.png";
 
 const Contact = () => {
   const [loading, setLoading] = useState(false);
@@ -36,15 +37,12 @@ const Contact = () => {
 
   return (
     <div className="pt-16">
-      <section className="bg-primary py-16 px-4">
-        <div className="container mx-auto text-center">
-          <h1 className="text-4xl font-bold text-primary-foreground">
-            Contact Us
-          </h1>
-          <p className="text-primary-foreground/80 mt-2">
-            We&apos;d love to hear from you
-          </p>
-        </div>
+      <section className="w-full">
+        <img
+          src={contactBreadcrumbImage}
+          alt="Contact page banner"
+          className="block h-auto w-full"
+        />
       </section>
 
       <section className="py-20 px-4">
